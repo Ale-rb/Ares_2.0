@@ -5,7 +5,7 @@ import pandas as pd
 db_connection = sqlite3.connect('ares.db')
 db_cursor = db_connection.cursor()
 
-# CREATE DB - Assicurati che i nomi colonne siano coerenti
+# CREATE DB 
 db_cursor.execute('''
 CREATE TABLE IF NOT EXISTS utenti (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
